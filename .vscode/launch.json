@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Gems Lab 2 (Main)",
+            "request": "launch",
+            "mainClass": "ua.lab.gems.Main",
+            "projectName": "gems-lab2",
+            "vmArgs": "-Dfile.encoding=UTF-8",
+            "console": "integratedTerminal",
+            "encoding": "UTF-8"
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "files.encoding": "utf8",
+    "files.autoGuessEncoding": false,
+    "java.jdt.ls.vmargs": "-Dfile.encoding=UTF-8",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.test.config": {
+        "vmArgs": ["-Dfile.encoding=UTF-8"]
+    }
+}
