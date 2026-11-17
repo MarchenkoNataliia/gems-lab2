@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- ===== ПРОСТІ ТИПИ ===== -->
+
+    <!-- ID-тип: має починатися з літери "g", далі цифри (g1, g2, ...) -->
+    <xs:simpleType name="GemIdType">
+        <xs:restriction base="xs:ID">
+            <xs:pattern value="g[0-9]+"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="NameType">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="2"/>
+            <xs:maxLength value="50"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Перелік: дорогоцінний / напівдорогоцінний -->
+    <xs:simpleType name="PreciousnessType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="дорогоцінний"/>
+            <xs:enumeration value="напівдорогоцінний"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="OriginType">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="2"/>
+            <xs:maxLength value="50"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Перелік кольорів -->
+    <xs:simpleType name="ColorType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="зелений"/>
+            <xs:enumeration value="червоний"/>
+            <xs:enumeration value="жовтий"/>
+            <xs:enumeration value="синій"/>
+            <xs:enumeration value="блакитний"/>
+            <xs:enumeration value="фіолетовий"/>
+            <xs:enumeration value="рожевий"/>
+            <xs:enumeration value="безбарвний"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Прозорість у відсотках: граничні значення 0..100 -->
+    <xs:simpleType name="TransparencyType">
+        <xs:restriction base="xs:integer">
+            <xs:minInclusive value="0"/>
+            <xs:maxInclusive value="100"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Кількість граней: граничні значення 4..15 -->
+    <xs:simpleType name="FacesType">
+        <xs:restriction base="xs:integer">
+            <xs:minInclusive value="4"/>
+            <xs:maxInclusive value="15"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Вага в каратах: > 0 і не більше 1000 -->
+    <xs:simpleType name="CaratType">
+        <xs:restriction base="xs:decimal">
+            <xs:minExclusive value="0"/>
+            <xs:maxInclusive value="1000"/>
+            <xs:fractionDigits value="2"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- ===== КОМПЛЕКСНІ ТИПИ ===== -->
+
+    <xs:complexType name="VisualParametersType">
+        <xs:sequence>
+            <xs:element name="Color" type="ColorType"/>
+            <xs:element name="Transparency" type="TransparencyType"/>
+            <xs:element name="Faces" type="FacesType"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="GemType">
+        <xs:sequence>
+            <xs:element name="Name" type="NameType"/>
+            <xs:element name="Preciousness" type="PreciousnessType"/>
+            <xs:element name="Origin" type="OriginType"/>
+            <xs:element name="VisualParameters" type="VisualParametersType"/>
+            <xs:element name="Value" type="CaratType"/>
+        </xs:sequence>
+        <!-- Обов'язковий атрибут типу ID -->
+        <xs:attribute name="id" type="GemIdType" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="GemsType">
+        <xs:sequence>
+            <xs:element name="Gem" type="GemType" minOccurs="1" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- ===== КОРЕНЕВИЙ ЕЛЕМЕНТ ===== -->
+    <xs:element name="Gems" type="GemsType"/>
+
+</xs:schema>

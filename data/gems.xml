@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Gems xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="gems.xsd">
+    <Gem id="g1">
+        <Name>Діамант</Name>
+        <Preciousness>дорогоцінний</Preciousness>
+        <Origin>ПАР</Origin>
+        <VisualParameters>
+            <Color>безбарвний</Color>
+            <Transparency>95</Transparency>
+            <Faces>12</Faces>
+        </VisualParameters>
+        <Value>2.50</Value>
+    </Gem>
+    <Gem id="g2">
+        <Name>Рубін</Name>
+        <Preciousness>дорогоцінний</Preciousness>
+        <Origin>М'янма</Origin>
+        <VisualParameters>
+            <Color>червоний</Color>
+            <Transparency>80</Transparency>
+            <Faces>10</Faces>
+        </VisualParameters>
+        <Value>3.10</Value>
+    </Gem>
+    <Gem id="g3">
+        <Name>Смарагд</Name>
+        <Preciousness>дорогоцінний</Preciousness>
+        <Origin>Колумбія</Origin>
+        <VisualParameters>
+            <Color>зелений</Color>
+            <Transparency>70</Transparency>
+            <Faces>8</Faces>
+        </VisualParameters>
+        <Value>1.80</Value>
+    </Gem>
+    <Gem id="g4">
+        <Name>Сапфір</Name>
+        <Preciousness>дорогоцінний</Preciousness>
+        <Origin>Шрі-Ланка</Origin>
+        <VisualParameters>
+            <Color>синій</Color>
+            <Transparency>85</Transparency>
+            <Faces>14</Faces>
+        </VisualParameters>
+        <Value>4.20</Value>
+    </Gem>
+    <Gem id="g5">
+        <Name>Аметист</Name>
+        <Preciousness>напівдорогоцінний</Preciousness>
+        <Origin>Уругвай</Origin>
+        <VisualParameters>
+            <Color>фіолетовий</Color>
+            <Transparency>60</Transparency>
+            <Faces>6</Faces>
+        </VisualParameters>
+        <Value>5.00</Value>
+    </Gem>
+    <Gem id="g6">
+        <Name>Топаз</Name>
+        <Preciousness>напівдорогоцінний</Preciousness>
+        <Origin>Бразилія</Origin>
+        <VisualParameters>
+            <Color>жовтий</Color>
+            <Transparency>75</Transparency>
+            <Faces>9</Faces>
+        </VisualParameters>
+        <Value>3.70</Value>
+    </Gem>
+    <Gem id="g7">
+        <Name>Гранат</Name>
+        <Preciousness>напівдорогоцінний</Preciousness>
+        <Origin>Індія</Origin>
+        <VisualParameters>
+            <Color>червоний</Color>
+            <Transparency>50</Transparency>
+            <Faces>5</Faces>
+        </VisualParameters>
+        <Value>6.30</Value>
+    </Gem>
+    <Gem id="g8">
+        <Name>Бірюза</Name>
+        <Preciousness>напівдорогоцінний</Preciousness>
+        <Origin>Іран</Origin>
+        <VisualParameters>
+            <Color>блакитний</Color>
+            <Transparency>20</Transparency>
+            <Faces>4</Faces>
+        </VisualParameters>
+        <Value>7.90</Value>
+    </Gem>
+</Gems>
